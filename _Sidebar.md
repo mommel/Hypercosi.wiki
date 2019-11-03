@@ -1,5 +1,5 @@
 # Views
-[Home](home)
-[Plan](plan)
-[Simulate](simulate)
-[Config](config)
+* [Home](home)
+* [Plan](plan)
+* [Simulate](simulate)
+* [Config](config)
