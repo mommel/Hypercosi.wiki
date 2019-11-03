@@ -1,6 +1,6 @@
 # Simulate
 
-_Here you can simulate the configuration you planed in the [Plan-Step](/plan)_
+_Here you can simulate the configuration you planed in the [Plan-Step](plan)_
 
 ![Simulation Screen](https://github.com/mommel/Hypercosi/raw/master/resources/screens/simulatorScreen.png)
 
