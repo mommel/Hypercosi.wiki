@@ -2,6 +2,8 @@
 
 _Here you can simulate the configuration you planed in the [Plan-Step](/plan)_
 
+![Simulation Screen](https://github.com/mommel/Hypercosi/raw/master/resources/screens/simulatorScreen.png)
+
 ## Options (WIP)
 * Select a video to run in the simulated screen
 * Select a different texture for the wall
